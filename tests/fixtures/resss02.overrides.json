@@ -1,0 +1,16 @@
+{
+  "game": "resss02",
+  "standard": 1,
+  "overrides": {
+    "duels.enabled": {
+      "value": false,
+      "reason": "PvP is phase 2 or cut (design Q12). If it ships: duels.leagues[*].weekly = [] and duels.daily_wins.reward = [] under the pvp.rewards reason; ratings, thresholds, entries, frames and the top-100 nameplate stay standard",
+      "base": true
+    },
+    "pvp.rewards": {
+      "value": "cosmetic_only",
+      "reason": "In a mode where owned power counts, money never buys rank or power currency (resss02 design §10.3, §11.3)",
+      "base": "resources"
+    }
+  }
+}

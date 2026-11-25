@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "status": "draft",
+  "source": "resss03 docs/DESIGN.md v4.4 and tools/economy_model.py, signed off 2026-11-24; Forge salvage, imbue, rune_fusion and transfer, the Vault ceiling, the quiet window, the rebate and the Comfort cap signed by both owners 2026-11-24",
+  "unsigned": {
+    "note": "dsq proposal (resss03-6d, 2026-11-25): pass points, point sources and per-tier tables; DESIGN §10 fixes only the season totals and prices. resss02 inherits them.",
+    "keys": ["passes.list"]
+  },
+  "economy": {
+    "hero": {
+      "max_level": 60,
+      "level_cap_per_rank": 6,
+      "level_cap_offset": 4,
+      "level_xp": { "base": 12, "num": 2, "den": 5 },
+      "level_gold": { "base": 80, "num": 2, "den": 1 },
+      "rank_units": [20, 30, 45, 65, 90, 120, 155, 195, 240]
+    },
+    "inn": {
+      "gold_e4": { "base": 600000, "per_s": 40000 },
+      "hero_xp_e4": { "base": 70000, "per_s": 3000 },
+      "materials_e4": { "base": 15000, "per_s": 400 },
+      "essence_e4": { "base": 3600, "per_s": 45 },
+      "cap_hours": 12,
+      "comfort_club_cap_hours": 16,
+      "comfort_bonus_cap": 10
+    },
+    "farm": {
+      "daily_cap_inn_hours": 2,
+      "repeat_clear_minutes": 20,
+      "backload_permille": [200, 400, 400],
+      "stage_drop_bp": 1000
+    },
+    "quick_nap": {
+      "hours": 2,
+      "free_claims": 1,
+      "gem_prices": [50, 100, 200, 200]
+    },
+    "ads": {
+      "daily_cap": 10
+    },
+    "free_budget": {
+      "scrolls_per_week": 30,
+      "gems_per_scroll": 50
+    },
+    "pvp": {
+      "rewards": "resources"
+    },
+    "banner": {
+      "recruit": {
+        "cost_scrolls": { "single": 5, "ten": 45 },
+        "odds_bp": { "rare": 8900, "epic": 900, "legendary": 200 },
+        "pity": 40,
+        "featured_bp": 5000,
+        "ten_floor": "epic",
+        "duplicate_shards": { "rare": 10, "epic": 20, "legendary": 40 }
+      },
+      "gear": {
+        "cost_gems": 350,
+        "tiers": [
+          { "tier": 4, "odds_bp": { "legendary": 9500, "mythic": 500 } },
+          { "tier": 5, "odds_bp": { "legendary": 8500, "mythic": 1500 } }
+        ],
+        "pity": 20,
+        "featured_bp": 5000
+      },
+      "cadence_days": 21
+    },
+    "forge": {
+      "upgrade": [
+          { "gold": 150, "materials": 7, "success_bp": 10000, "bonus_points": 20 },
+          { "gold": 220, "materials": 9, "success_bp": 9500, "bonus_points": 20 },
+          { "gold": 300, "materials": 12, "success_bp": 9000, "bonus_points": 20 },
+          { "gold": 400, "materials": 16, "success_bp": 8500, "bonus_points": 20 },
+          { "gold": 520, "materials": 20, "success_bp": 8000, "bonus_points": 20 },
+          { "gold": 650, "materials": 25, "success_bp": 7500, "bonus_points": 20 },
+          { "gold": 780, "materials": 31, "success_bp": 7000, "bonus_points": 20 },
+          { "gold": 900, "materials": 40, "success_bp": 6500, "bonus_points": 20 },
+          { "gold": 1080, "materials": 46, "success_bp": 6000, "bonus_points": 18 },
+          { "gold": 1280, "materials": 54, "success_bp": 5500, "bonus_points": 18 },
+          { "gold": 1500, "materials": 64, "success_bp": 5000, "bonus_points": 16 },
+          { "gold": 1750, "materials": 76, "success_bp": 4500, "bonus_points": 16 },
+          { "gold": 2050, "materials": 90, "success_bp": 4000, "bonus_points": 15 },
+          { "gold": 2400, "materials": 105, "success_bp": 3500, "bonus_points": 13 },
+          { "gold": 2800, "materials": 125, "success_bp": 3000, "bonus_points": 13 }
+      ],
+      "bonus_bar": 100,
+      "bonus_levels": 2,
+      "rarity_permille": { "common": 400, "uncommon": 600, "rare": 1000, "epic": 1500, "legendary": 2200, "mythic": 3000 },
+      "reroll": { "gold": 300, "materials": 12, "step_permille": 250, "cap_permille": 4000 },
+      "transfer": { "level_bp": 8000, "same_slot": true },
+      "salvage": {
+        "base_materials": { "common": 2, "uncommon": 4, "rare": 8, "epic": 16, "legendary": 32, "mythic": 64 },
+        "refund_permille": 500
+      },
+      "imbue": { "gold": 1000, "materials": 40, "min_rarity": "epic" },
+      "rune_fusion": { "inputs": 3, "max_level": 5, "gold": [500, 1500, 4500, 13500] }
+    },
+    "settlement": {
+      "first_clear": {
+        "gold_e4": { "base": 1000000, "per_s": 100000 },
+        "hero_xp_e4": { "base": 180000, "per_s": 10000 },
+        "materials_e4": { "base": 20000, "per_s": 600 },
+        "boss_essence_e4": { "base": 120000, "per_s": 4000 },
+        "boss_k": 2
+      },
+      "keep_permille": { "clear": 1000, "retreat": 1000, "wipe": 700 }
+    },
+    "expeditions": {
+      "trip_hours": [1, 4, 8],
+      "slots": 3,
+      "comfort_club_slots": 5,
+      "daily_slot_hours": 8,
+      "inn_hour_den": 6,
+      "rune_bp": 2500,
+      "rune_trip_hours": 8,
+      "rune_level": 1,
+      "signal": { "per_week": 1, "trip_hours": 8, "scrolls": 3 }
+    },
+    "store": {
+      "gem_packs": [
+        { "usd_cents": 99, "gems": 80 },
+        { "usd_cents": 499, "gems": 500 },
+        { "usd_cents": 999, "gems": 1050 },
+        { "usd_cents": 1999, "gems": 2200 },
+        { "usd_cents": 4999, "gems": 5800 },
+        { "usd_cents": 9999, "gems": 12000 }
+      ],
+      "first_purchase_double": true,
+      "offers": [
+        { "family": "comfort_club", "usd_cents": 999, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "once" },
+        { "family": "loadout_expansion", "usd_cents": 299, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "once" },
+        { "family": "growth_fund_1_premium", "usd_cents": 999, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "once" },
+        { "family": "growth_fund_1_basic", "usd_cents": 99, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "once" },
+        { "family": "growth_fund_2_premium", "usd_cents": 1499, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "once" },
+        { "family": "growth_fund_2_basic", "usd_cents": 99, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "once" },
+        {
+          "family": "starter",
+          "usd_cents": 99,
+          "contents": [
+            { "kind": "currency", "id": 3, "amount": 10 },
+            { "kind": "currency", "id": 0, "amount": 2000 },
+            { "kind": "token", "amount": 1 }
+          ],
+          "limit": "once"
+        },
+        {
+          "family": "adventurer",
+          "usd_cents": 499,
+          "contents": [
+            { "kind": "currency", "id": 3, "amount": 30 },
+            { "kind": "currency", "id": 4, "amount": 500 },
+            { "kind": "currency", "id": 1, "amount": 300 },
+            { "kind": "token", "amount": 1 }
+          ],
+          "limit": "once"
+        },
+        {
+          "family": "founder",
+          "usd_cents": 999,
+          "contents": [
+            { "kind": "currency", "id": 3, "amount": 60 },
+            { "kind": "currency", "id": 4, "amount": 1000 },
+            { "kind": "gear", "amount": 1 },
+            { "kind": "decor", "amount": 1 }
+          ],
+          "limit": "once"
+        },
+        { "family": "daily_free_gems", "usd_cents": 0, "contents": [{ "kind": "currency", "id": 4, "amount": 30 }], "limit": "per_day" },
+        { "family": "daily_free_scrolls", "usd_cents": 0, "contents": [{ "kind": "currency", "id": 3, "amount": 2 }], "limit": "per_day" },
+        {
+          "family": "forge_s",
+          "usd_cents": 499,
+          "contents": [{ "kind": "currency", "id": 0, "amount": 10000 }, { "kind": "currency", "id": 1, "amount": 400 }],
+          "limit": "none"
+        },
+        {
+          "family": "forge_l",
+          "usd_cents": 1999,
+          "contents": [{ "kind": "currency", "id": 0, "amount": 50000 }, { "kind": "currency", "id": 1, "amount": 1800 }],
+          "limit": "none"
+        },
+        { "family": "rankup_s", "usd_cents": 499, "contents": [{ "kind": "currency", "id": 2, "amount": 100 }], "limit": "per_day" },
+        { "family": "rankup_l", "usd_cents": 1999, "contents": [{ "kind": "currency", "id": 2, "amount": 450 }], "limit": "per_week" },
+        {
+          "family": "hero_levelup",
+          "usd_cents": 1999,
+          "contents": [{ "kind": "hero_xp", "id": 0, "amount": 12000 }, { "kind": "currency", "id": 0, "amount": 50000 }],
+          "limit": "none"
+        },
+        {
+          "family": "featured_hero",
+          "usd_cents": 1499,
+          "contents": [{ "kind": "currency", "id": 3, "amount": 45 }, { "kind": "shards", "amount": 10 }],
+          "limit": "none"
+        },
+        { "family": "season_pass", "usd_cents": 799, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "per_season" },
+        { "family": "event_pass", "usd_cents": 499, "contents": [{ "kind": "entitlement", "amount": 1 }], "limit": "per_event" },
+        {
+          "family": "season_pass_deluxe",
+          "usd_cents": 1799,
+          "contents": [{ "kind": "entitlement", "amount": 1 }, { "kind": "entitlement", "amount": 1 }, { "kind": "token", "amount": 10 }],
+          "limit": "per_season"
+        },
+        {
+          "family": "season_pass_deluxe_upgrade",
+          "usd_cents": 1000,
+          "contents": [{ "kind": "entitlement", "amount": 1 }, { "kind": "token", "amount": 10 }],
+          "limit": "per_season",
+          "upgrade_of": "season_pass"
+        }
+      ],
+      "growth_funds": [
+        {
+          "id": "growth_fund_1",
+          "premium_offer": "growth_fund_1_premium",
+          "basic_offer": "growth_fund_1_basic",
+          "milestones": [
+            [{ "kind": "currency", "id": 4, "amount": 300 }, { "kind": "currency", "id": 3, "amount": 10 }],
+            [{ "kind": "currency", "id": 4, "amount": 300 }, { "kind": "currency", "id": 3, "amount": 10 }],
+            [
+              { "kind": "currency", "id": 4, "amount": 300 },
+              { "kind": "currency", "id": 3, "amount": 10 },
+              { "kind": "currency", "id": 2, "amount": 50 }
+            ],
+            [
+              { "kind": "currency", "id": 4, "amount": 300 },
+              { "kind": "currency", "id": 3, "amount": 10 },
+              { "kind": "currency", "id": 2, "amount": 100 }
+            ],
+            [
+              { "kind": "currency", "id": 4, "amount": 1000 },
+              { "kind": "currency", "id": 3, "amount": 20 },
+              { "kind": "currency", "id": 2, "amount": 200 }
+            ]
+          ]
+        },
+        {
+          "id": "growth_fund_2",
+          "premium_offer": "growth_fund_2_premium",
+          "basic_offer": "growth_fund_2_basic",
+          "milestones": [
+            [
+              { "kind": "currency", "id": 4, "amount": 400 },
+              { "kind": "currency", "id": 3, "amount": 10 },
+              { "kind": "currency", "id": 2, "amount": 80 }
+            ],
+            [
+              { "kind": "currency", "id": 4, "amount": 400 },
+              { "kind": "currency", "id": 3, "amount": 10 },
+              { "kind": "currency", "id": 2, "amount": 80 }
+            ],
+            [
+              { "kind": "currency", "id": 4, "amount": 400 },
+              { "kind": "currency", "id": 3, "amount": 10 },
+              { "kind": "currency", "id": 2, "amount": 80 }
+            ],
+            [
+              { "kind": "currency", "id": 4, "amount": 400 },
+              { "kind": "currency", "id": 3, "amount": 10 },
+              { "kind": "currency", "id": 2, "amount": 80 }
+            ],
+            [
+              { "kind": "currency", "id": 4, "amount": 1200 },
+              { "kind": "currency", "id": 3, "amount": 20 },
+              { "kind": "currency", "id": 2, "amount": 250 }
+            ]
+          ]
+        }
+      ],
+      "fund_basic_permille": 100,
+      "vault": { "usd_cents": 499, "cap": 1500, "daily_ceiling": 100 },
+      "reminders": { "per_day": 1, "lifetime_hours": 24 },
+      "moments": { "per_day": 1, "lifetime_hours": 24 },
+      "quiet_min_minutes": 30,
+      "quiet_max_minutes": 120,
+      "rebate": {
+        "tiers": [
+          { "gems_spent": 1000, "scrolls": 2 },
+          { "gems_spent": 3000, "scrolls": 7 },
+          { "gems_spent": 6000, "scrolls": 15 },
+          { "gems_spent": 12000, "scrolls": 30 }
+        ]
+      }
+    },
+    "quests": {
+      "sets": [
+        {
+          "id": "daily_orders",
+          "reset": "per_day",
+          "milestones": [
+            {
+              "points": 3,
+              "reward": [
+                { "kind": "currency", "id": 0, "amount": 400 },
+                { "kind": "hero_xp", "id": 0, "amount": 80 },
+                { "kind": "currency", "id": 1, "amount": 15 },
+                { "kind": "currency", "id": 2, "amount": 4 },
+                { "kind": "currency", "id": 3, "amount": 1 }
+              ],
+              "opening": { "count": 7, "bonus": [{ "kind": "currency", "id": 3, "amount": 7 }] }
+            }
+          ]
+        },
+        {
+          "id": "weekly_contract",
+          "reset": "per_week",
+          "milestones": [
+            {
+              "points": 3,
+              "reward": [
+                { "kind": "currency", "id": 0, "amount": 1200 },
+                { "kind": "hero_xp", "id": 0, "amount": 120 },
+                { "kind": "currency", "id": 1, "amount": 25 },
+                { "kind": "currency", "id": 2, "amount": 8 },
+                { "kind": "currency", "id": 3, "amount": 6 },
+                { "kind": "currency", "id": 4, "amount": 60 }
+              ],
+              "opening": { "count": 1, "bonus": [{ "kind": "currency", "id": 3, "amount": 8 }] }
+            }
+          ]
+        }
+      ]
+    },
+    "daily_boss": {
+      "participation": [
+        { "kind": "currency", "id": 0, "amount": 200 },
+        { "kind": "hero_xp", "id": 0, "amount": 50 },
+        { "kind": "currency", "id": 1, "amount": 10 },
+        { "kind": "currency", "id": 2, "amount": 2 },
+        { "kind": "currency", "id": 4, "amount": 10 }
+      ],
+      "tiers": [
+        { "id": "silver", "top_permille": 500, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "currency", "id": 1, "amount": 15 }] },
+        { "id": "gold", "top_permille": 250, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "currency", "id": 1, "amount": 30 }] }
+      ],
+      "weekly": { "tier": 1, "days": 5 }
+    },
+    "passes": {
+      "list": [
+        {
+          "id": "season",
+          "reset": "per_season",
+          "tiers": 40,
+          "points_per_tier": 100,
+          "sources": [
+            { "from": "quest", "set": "daily_orders", "points": 50 },
+            { "from": "quest", "set": "weekly_contract", "points": 200 },
+            { "from": "daily_boss", "points": 20 }
+          ],
+          "tracks": [
+          {
+            "id": "free",
+            "rewards": [
+              { "tier": 1, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 2, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 3, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 4, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 5, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 6, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 7, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 8, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 9, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 10, "reward": [{ "kind": "currency", "id": 0, "amount": 200 }, { "kind": "hero_xp", "id": 0, "amount": 25 }, { "kind": "currency", "id": 1, "amount": 5 }, { "kind": "currency", "id": 2, "amount": 1 }, { "kind": "cosmetic", "amount": 1 }] },
+              { "tier": 11, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 12, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 13, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 14, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 15, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 16, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 17, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 18, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 19, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 20, "reward": [{ "kind": "currency", "id": 0, "amount": 300 }, { "kind": "hero_xp", "id": 0, "amount": 35 }, { "kind": "currency", "id": 1, "amount": 7 }, { "kind": "currency", "id": 2, "amount": 1 }] },
+              { "tier": 21, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 22, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 23, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 24, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 25, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }, { "kind": "cosmetic", "amount": 1 }] },
+              { "tier": 26, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 27, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 28, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 29, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 30, "reward": [{ "kind": "currency", "id": 0, "amount": 500 }, { "kind": "hero_xp", "id": 0, "amount": 65 }, { "kind": "currency", "id": 1, "amount": 13 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 31, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 32, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 33, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 34, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 35, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 36, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 37, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 38, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 39, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }] },
+              { "tier": 40, "reward": [{ "kind": "currency", "id": 0, "amount": 600 }, { "kind": "hero_xp", "id": 0, "amount": 75 }, { "kind": "currency", "id": 1, "amount": 15 }, { "kind": "currency", "id": 2, "amount": 3 }, { "kind": "cosmetic", "amount": 1 }] }
+            ]
+          },
+          {
+            "id": "premium", "paid": true,
+            "rewards": [
+              { "tier": 1, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 2, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 3, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 4, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 5, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 6, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 7, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 8, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 9, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 10, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 11, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 12, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 13, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 14, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 15, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 16, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 17, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 18, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 19, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 20, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }, { "kind": "cosmetic", "amount": 1 }] },
+              { "tier": 21, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 22, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 23, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 24, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 25, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 26, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 27, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 28, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 29, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 30, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 31, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 32, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 33, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 34, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 35, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 36, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }] },
+              { "tier": 37, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 38, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 39, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }] },
+              { "tier": 40, "reward": [{ "kind": "currency", "id": 4, "amount": 25 }, { "kind": "currency", "id": 2, "amount": 6 }, { "kind": "currency", "id": 3, "amount": 3 }, { "kind": "cosmetic", "amount": 1 }] }
+            ]
+          },
+          {
+            "id": "deluxe", "paid": true,
+            "rewards": [
+              { "tier": 1, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }, { "kind": "cosmetic", "amount": 1 }] },
+              { "tier": 2, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 3, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 4, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 5, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 6, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 7, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 8, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 9, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 10, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 11, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 12, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 13, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 14, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 15, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 16, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 17, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 18, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 19, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 20, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 21, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 22, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 23, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 24, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 25, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 26, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 27, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 28, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 29, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 30, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 31, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 32, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 33, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 34, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 35, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 36, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 37, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 38, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 39, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] },
+              { "tier": 40, "reward": [{ "kind": "currency", "id": 4, "amount": 20 }] }
+            ]
+          }
+          ]
+        }
+      ]
+    },
+    "events": {
+      "bands": [
+        { "id": "duel_season", "scored_by": "duel", "rows": [{ "to_rank": 100, "reward": [{ "kind": "cosmetic", "amount": 1 }] }] }
+      ]
+    },
+    "duels": {
+      "enabled": true,
+      "start_rating": 1000,
+      "carry_permille": 500,
+      "k_attack": 32,
+      "k_defense": 16,
+      "entries": { "daily": 5, "revenge": 1 },
+      "leagues": [
+        { "id": "tide", "min_rating": 0, "weekly": [{ "kind": "currency", "id": 3, "amount": 1 }, { "kind": "currency", "id": 4, "amount": 20 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
+        { "id": "shoal", "min_rating": 1100, "weekly": [{ "kind": "currency", "id": 3, "amount": 2 }, { "kind": "currency", "id": 4, "amount": 30 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
+        { "id": "beacon", "min_rating": 1250, "weekly": [{ "kind": "currency", "id": 3, "amount": 3 }, { "kind": "currency", "id": 4, "amount": 40 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
+        { "id": "lighthouse", "min_rating": 1400, "weekly": [{ "kind": "currency", "id": 3, "amount": 4 }, { "kind": "currency", "id": 4, "amount": 60 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
+        { "id": "admiral", "min_rating": 1550, "weekly": [{ "kind": "currency", "id": 3, "amount": 5 }, { "kind": "currency", "id": 4, "amount": 80 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] }
+      ],
+      "daily_wins": { "count": 2, "reward": [{ "kind": "currency", "id": 4, "amount": 5 }, { "kind": "currency", "id": 0, "amount": 300 }] },
+      "season_band": "duel_season"
+    }
+  }
+}

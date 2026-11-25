@@ -1,0 +1,78 @@
+{
+  "game": "dsq",
+  "status": "ready",
+  "source": "resss03 tools/economy_model.py (DESIGN.md §6, §8, §10, §12, §14), mirrored for the parity check",
+  "chapters": 10,
+  "threat": {
+    "boss_hp": [1.10, 1.22, 1.37, 1.50, 1.64, 1.80, 1.96, 2.08, 2.21, 2.34],
+    "boss_pw": [1.05, 1.12, 1.20, 1.28, 1.36, 1.44, 1.51, 1.58, 1.65, 1.72],
+    "hp_weight": 65, "pw_weight": 35, "target_slope": 0.55
+  },
+  "power": {
+    "level_w": 0.65, "point_w": 0.30,
+    "rank_w": { "rare": 1.6, "epic": 2.0, "legendary": 2.4 },
+    "rarity_base": { "rare": 0.0, "epic": 3.0, "legendary": 6.0 },
+    "gear_base": { "common": 1.0, "uncommon": 1.8, "rare": 3.0, "epic": 4.5, "legendary": 6.5, "mythic": 9.0 },
+    "gear_up_w": 0.06, "levels_per_skill_point": 4, "skill_point_cap": 15, "gear_slots": 30, "squad_size": 5
+  },
+  "heroes": [
+    { "name": "Iona", "rarity": "rare" }, { "name": "Pell", "rarity": "rare" }, { "name": "Odo", "rarity": "rare" },
+    { "name": "Rill", "rarity": "rare" }, { "name": "Mara", "rarity": "rare" }, { "name": "Brann", "rarity": "epic" },
+    { "name": "Vesna", "rarity": "epic" }, { "name": "Kez", "rarity": "legendary" }, { "name": "Dain", "rarity": "legendary" }
+  ],
+  "roster": { "rare": 6, "epic": 6, "legendary": 6 },
+  "squads": [
+    ["Iona", "Pell", "Odo", "Rill", "Mara"],
+    ["Iona", "Pell", "Odo", "Mara", "Brann"],
+    ["Iona", "Pell", "Brann", "Vesna", "Dain"],
+    ["Iona", "Brann", "Vesna", "Kez", "Dain"], ["Iona", "Brann", "Vesna", "Kez", "Dain"],
+    ["Iona", "Brann", "Vesna", "Kez", "Dain"], ["Iona", "Brann", "Vesna", "Kez", "Dain"],
+    ["Iona", "Brann", "Vesna", "Kez", "Dain"], ["Iona", "Brann", "Vesna", "Kez", "Dain"],
+    ["Iona", "Brann", "Vesna", "Kez", "Dain"]
+  ],
+  "profiles": [
+    { "level": 8, "ranks": [1, 1, 1, 1, 1], "gear": [{ "count": 6, "rarity": "common", "up": 0 }] },
+    { "level": 60, "ranks": [1, 1, 1, 2, 2], "gear": [{ "count": 10, "rarity": "uncommon", "up": 1 }] },
+    { "level": 60, "ranks": [2, 2, 2, 2, 3], "gear": [{ "count": 15, "rarity": "uncommon", "up": 2 }] },
+    { "level": 60, "ranks": [2, 3, 3, 3, 3], "gear": [{ "count": 16, "rarity": "rare", "up": 2 }] },
+    { "level": 60, "ranks": [3, 4, 4, 4, 4], "gear": [{ "count": 22, "rarity": "rare", "up": 3 }] },
+    { "level": 60, "ranks": [4, 5, 5, 5, 5], "gear": [{ "count": 25, "rarity": "rare", "up": 4 }] },
+    { "level": 60, "ranks": [5, 5, 6, 6, 6], "gear": [{ "count": 28, "rarity": "epic", "up": 3 }] },
+    { "level": 60, "ranks": [6, 6, 6, 7, 7], "gear": [{ "count": 30, "rarity": "epic", "up": 4 }] },
+    { "level": 60, "ranks": [7, 7, 7, 7, 7], "gear": [{ "count": 30, "rarity": "legendary", "up": 3 }] },
+    { "level": 60, "ranks": [7, 8, 8, 8, 8], "gear": [{ "count": 30, "rarity": "legendary", "up": 4 }] }
+  ],
+  "min_gap": [2, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+  "income": {
+    "stages_per_chapter": 12,
+    "inn_hours_per_day": 24,
+    "expedition_open_stage": 15,
+    "quest_sets": ["daily_orders", "weekly_contract"],
+    "daily_boss": true,
+    "pass": { "id": "season", "season_days": 56, "pace": "points" },
+    "tutorial": [3000, 500],
+    "tutorial_gear": 3,
+    "stage_clears_per_day": 2,
+    "tier_xp": [60, 100, 160, 230, 320],
+    "tier_materials": [8, 12, 20, 30, 40],
+    "tier_unlock_bosses": [1, 1, 3, 5, 8],
+    "tier_rarity": [
+      { "lo": "common", "p": 0.9, "hi": "uncommon" }, { "lo": "uncommon", "p": 0.9, "hi": "rare" },
+      { "lo": "rare", "p": 0.9, "hi": "epic" }, { "lo": "epic", "p": 0.9, "hi": "legendary" },
+      { "lo": "legendary", "p": 1.0, "hi": "legendary" }
+    ],
+    "first_clear_rarity": ["common", "uncommon", "uncommon", "rare", "rare", "epic", "epic", "epic", "legendary", "legendary"],
+    "first_clear_gear_choices": 3,
+    "farm_items_per_day": 1,
+    "tower": { "floors_per_chapter": 3, "gold": [180, 20], "hero_xp": [40, 10], "materials_base": 6, "materials_floors_per_unit": 5 },
+    "growth_fund": { "id": "growth_fund_1", "milestone_chapters": [1, 2, 3, 4, 5] }
+  },
+  "recruit_cohorts": [
+    { "label": "Base, 29.7", "weekly_scrolls": 29.7 },
+    { "label": "Half of Gems spent elsewhere, 27.35", "weekly_scrolls": 27.35 },
+    { "label": "Shoal duelist, free + Shoal duels", "weekly_scrolls": 29.7, "duel_league": "shoal" },
+    { "label": "Admiral duelist, free + Admiral duels", "weekly_scrolls": 29.7, "duel_league": "admiral" }
+  ],
+  "forge_trials": 1000,
+  "forge_seed": 20261123
+}

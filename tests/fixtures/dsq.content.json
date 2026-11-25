@@ -1,0 +1,590 @@
+{
+ "game": "dsq",
+ "status": "draft",
+ "heroes": [
+  {
+   "id": 1,
+   "name": "Iona Brine",
+   "rarity": "rare",
+   "access": "start",
+   "recruit": true
+  },
+  {
+   "id": 2,
+   "name": "Pell Reed",
+   "rarity": "rare",
+   "access": "start",
+   "recruit": true
+  },
+  {
+   "id": 3,
+   "name": "Odo Wick",
+   "rarity": "rare",
+   "access": "start",
+   "recruit": true
+  },
+  {
+   "id": 4,
+   "name": "Rill Vale",
+   "rarity": "rare",
+   "access": "stage",
+   "unlock": "1-2",
+   "recruit": true
+  },
+  {
+   "id": 5,
+   "name": "Mara Silt",
+   "rarity": "rare",
+   "access": "stage",
+   "unlock": "1-4",
+   "recruit": true
+  }
+ ],
+ "slots": [
+  {
+   "id": 0,
+   "name": "weapon"
+  },
+  {
+   "id": 1,
+   "name": "headgear"
+  },
+  {
+   "id": 2,
+   "name": "coat"
+  },
+  {
+   "id": 3,
+   "name": "off-hand"
+  },
+  {
+   "id": 4,
+   "name": "gloves"
+  },
+  {
+   "id": 5,
+   "name": "charm"
+  }
+ ],
+ "rarity": {
+  "common": {
+   "affixes": 1,
+   "sockets_min": 0,
+   "sockets_max": 0,
+   "set": false,
+   "range_permille": 600
+  },
+  "uncommon": {
+   "affixes": 2,
+   "sockets_min": 0,
+   "sockets_max": 1,
+   "set": false,
+   "range_permille": 800
+  },
+  "rare": {
+   "affixes": 3,
+   "sockets_min": 1,
+   "sockets_max": 1,
+   "set": false,
+   "range_permille": 1000
+  },
+  "epic": {
+   "affixes": 4,
+   "sockets_min": 1,
+   "sockets_max": 2,
+   "set": true,
+   "range_permille": 1200
+  },
+  "legendary": {
+   "affixes": 4,
+   "sockets_min": 2,
+   "sockets_max": 2,
+   "set": true,
+   "range_permille": 1400,
+   "unique": true
+  },
+  "mythic": {
+   "affixes": 5,
+   "sockets_min": 3,
+   "sockets_max": 3,
+   "set": true,
+   "range_permille": 1600,
+   "unique": true
+  }
+ },
+ "tier_permille": [
+  1000,
+  1050,
+  1100,
+  1150,
+  1200
+ ],
+ "round_to": 10,
+ "gear": [
+  {
+   "id": 1,
+   "name": "Driftwood Spear",
+   "slot": 0,
+   "rarity": "common"
+  },
+  {
+   "id": 2,
+   "name": "Netcaster's Sling",
+   "slot": 0,
+   "rarity": "common"
+  },
+  {
+   "id": 3,
+   "name": "Rimeglass Rod",
+   "slot": 0,
+   "rarity": "common"
+  }
+ ],
+ "affixes": [
+  {
+   "id": 1,
+   "name": "Might"
+  },
+  {
+   "id": 2,
+   "name": "Vigor"
+  },
+  {
+   "id": 3,
+   "name": "Haste"
+  },
+  {
+   "id": 4,
+   "name": "Spark"
+  },
+  {
+   "id": 5,
+   "name": "Reach"
+  },
+  {
+   "id": 6,
+   "name": "Ward"
+  },
+  {
+   "id": 7,
+   "name": "Frost"
+  },
+  {
+   "id": 8,
+   "name": "Ember"
+  },
+  {
+   "id": 9,
+   "name": "Corrode"
+  },
+  {
+   "id": 10,
+   "name": "Volley"
+  },
+  {
+   "id": 11,
+   "name": "Elitebane"
+  },
+  {
+   "id": 12,
+   "name": "Brace"
+  },
+  {
+   "id": 13,
+   "name": "Stoneguard"
+  }
+ ],
+ "pools": [
+  {
+   "slot": 0,
+   "rolls": [
+    {
+     "id": 1,
+     "min": 200,
+     "max": 350,
+     "weight": 30
+    },
+    {
+     "id": 3,
+     "min": 100,
+     "max": 200,
+     "weight": 10
+    },
+    {
+     "id": 5,
+     "min": 200,
+     "max": 400,
+     "weight": 8
+    },
+    {
+     "id": 7,
+     "min": 300,
+     "max": 500,
+     "weight": 8
+    },
+    {
+     "id": 8,
+     "min": 300,
+     "max": 500,
+     "weight": 8
+    },
+    {
+     "id": 9,
+     "min": 300,
+     "max": 500,
+     "weight": 8
+    },
+    {
+     "id": 10,
+     "min": 250,
+     "max": 450,
+     "weight": 20
+    },
+    {
+     "id": 11,
+     "min": 200,
+     "max": 400,
+     "weight": 15
+    }
+   ]
+  },
+  {
+   "slot": 1,
+   "rolls": [
+    {
+     "id": 2,
+     "min": 200,
+     "max": 350,
+     "weight": 30
+    },
+    {
+     "id": 3,
+     "min": 100,
+     "max": 200,
+     "weight": 20
+    },
+    {
+     "id": 4,
+     "min": 200,
+     "max": 400,
+     "weight": 20
+    },
+    {
+     "id": 7,
+     "min": 300,
+     "max": 500,
+     "weight": 5
+    },
+    {
+     "id": 8,
+     "min": 300,
+     "max": 500,
+     "weight": 5
+    },
+    {
+     "id": 9,
+     "min": 300,
+     "max": 500,
+     "weight": 5
+    },
+    {
+     "id": 12,
+     "min": 200,
+     "max": 350,
+     "weight": 10
+    }
+   ]
+  },
+  {
+   "slot": 2,
+   "rolls": [
+    {
+     "id": 2,
+     "min": 200,
+     "max": 350,
+     "weight": 35
+    },
+    {
+     "id": 3,
+     "min": 100,
+     "max": 200,
+     "weight": 5
+    },
+    {
+     "id": 4,
+     "min": 200,
+     "max": 400,
+     "weight": 5
+    },
+    {
+     "id": 6,
+     "min": 300,
+     "max": 500,
+     "weight": 15
+    },
+    {
+     "id": 12,
+     "min": 200,
+     "max": 350,
+     "weight": 25
+    },
+    {
+     "id": 13,
+     "min": 100,
+     "max": 200,
+     "weight": 10
+    }
+   ]
+  },
+  {
+   "slot": 3,
+   "rolls": [
+    {
+     "id": 2,
+     "min": 200,
+     "max": 350,
+     "weight": 20
+    },
+    {
+     "id": 4,
+     "min": 200,
+     "max": 400,
+     "weight": 10
+    },
+    {
+     "id": 5,
+     "min": 200,
+     "max": 400,
+     "weight": 10
+    },
+    {
+     "id": 6,
+     "min": 300,
+     "max": 500,
+     "weight": 30
+    },
+    {
+     "id": 12,
+     "min": 200,
+     "max": 350,
+     "weight": 15
+    },
+    {
+     "id": 13,
+     "min": 100,
+     "max": 200,
+     "weight": 15
+    }
+   ]
+  },
+  {
+   "slot": 4,
+   "rolls": [
+    {
+     "id": 1,
+     "min": 200,
+     "max": 350,
+     "weight": 25
+    },
+    {
+     "id": 3,
+     "min": 100,
+     "max": 200,
+     "weight": 20
+    },
+    {
+     "id": 7,
+     "min": 300,
+     "max": 500,
+     "weight": 8
+    },
+    {
+     "id": 8,
+     "min": 300,
+     "max": 500,
+     "weight": 8
+    },
+    {
+     "id": 9,
+     "min": 300,
+     "max": 500,
+     "weight": 8
+    },
+    {
+     "id": 10,
+     "min": 250,
+     "max": 450,
+     "weight": 15
+    },
+    {
+     "id": 11,
+     "min": 200,
+     "max": 400,
+     "weight": 15
+    }
+   ]
+  },
+  {
+   "slot": 5,
+   "rolls": [
+    {
+     "id": 1,
+     "min": 200,
+     "max": 350,
+     "weight": 10
+    },
+    {
+     "id": 2,
+     "min": 200,
+     "max": 350,
+     "weight": 10
+    },
+    {
+     "id": 4,
+     "min": 200,
+     "max": 400,
+     "weight": 20
+    },
+    {
+     "id": 5,
+     "min": 200,
+     "max": 400,
+     "weight": 15
+    },
+    {
+     "id": 6,
+     "min": 300,
+     "max": 500,
+     "weight": 5
+    },
+    {
+     "id": 7,
+     "min": 300,
+     "max": 500,
+     "weight": 10
+    },
+    {
+     "id": 8,
+     "min": 300,
+     "max": 500,
+     "weight": 10
+    },
+    {
+     "id": 9,
+     "min": 300,
+     "max": 500,
+     "weight": 10
+    },
+    {
+     "id": 11,
+     "min": 200,
+     "max": 400,
+     "weight": 10
+    }
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": 101,
+   "name": "Breakwater",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Rimefast",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Kindling",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Brinebite",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Stormsignal",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Tidewatch",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "starter_gear": [
+  {
+   "def": 1,
+   "affixes": [
+    {
+     "id": 1,
+     "value": 150
+    }
+   ]
+  },
+  {
+   "def": 2,
+   "affixes": [
+    {
+     "id": 10,
+     "value": 200
+    }
+   ]
+  },
+  {
+   "def": 3,
+   "affixes": [
+    {
+     "id": 7,
+     "value": 240
+    }
+   ]
+  }
+ ]
+}
