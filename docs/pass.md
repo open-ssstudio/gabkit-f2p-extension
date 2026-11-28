@@ -1,7 +1,7 @@
 # Passes, login calendar and wheel
 
 `f2p.pass` (`src/pass.zig`) and `f2p.login` (`src/login.zig`). Brief §5.6, step 8 of the retention layer
-([meta-layer-proposal.md](meta-layer-proposal.md)).
+(the hub spec `product/meta-layer-proposal.md`).
 
 ## Who owns what
 

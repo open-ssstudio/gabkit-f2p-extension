@@ -6,7 +6,7 @@
 ## State
 
 `Pity{ since, guaranteed }`, once for recruit and once for gear (`banner.State`). Each carries across banners, and the
-gear one across slots and tiers. Its saved shape is in [save-proposal.md](save-proposal.md), which is blocked.
+gear one across slots and tiers. Its saved shape is in the hub spec `product/save-proposal.md`, which is blocked.
 
 ## Calls
 

@@ -1,6 +1,6 @@
 # Events and rank bands
 
-`f2p.event` (`src/event.zig`). Retention step 9 ([meta-layer-proposal.md](meta-layer-proposal.md)), brief §5.10.
+`f2p.event` (`src/event.zig`). Retention step 9 (the hub spec `product/meta-layer-proposal.md`), brief §5.10.
 
 **Opt-in, no v1 values.** Neither game runs events at v1: dsq's signed design has no limited-event mode, and resss02
 lists events as "Later". The package ships the shape and the rules; a game that designs an event mode brings its

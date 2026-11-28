@@ -10,7 +10,7 @@
 //!   contribution is at least `min_contribution`. Chests are cosmetics only (schema check), so a guild never pays
 //!   power or rank. The server pays the period's chests at its close; a call during the period pays early.
 //!
-//! State is caller-owned (a proposed save module, blocked; see docs/save-proposal.md) and written only after the
+//! State is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md) and written only after the
 //! grant succeeds.
 
 const std = @import("std");

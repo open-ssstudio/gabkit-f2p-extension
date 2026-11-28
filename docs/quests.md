@@ -1,6 +1,6 @@
 # Quests, achievements and task lists
 
-`f2p.quests` (`src/quests.zig`). Brief §5.7, step 7 of the retention layer ([meta-layer-proposal.md](meta-layer-proposal.md)).
+`f2p.quests` (`src/quests.zig`). Brief §5.7, step 7 of the retention layer (the hub spec `product/meta-layer-proposal.md`).
 
 ## Who owns what
 
@@ -62,7 +62,7 @@ quest content starts, inside the shared free budget.
 ## State
 
 `{ period, progress[16], claimed, owed[8], claims[8] }`. It is caller-owned and persisted later (save sign-off
-pending; proposed in [save-proposal.md](save-proposal.md)). `claims` is lifetime and carries the opening count.
+pending; proposed in the hub spec `product/save-proposal.md`). `claims` is lifetime and carries the opening count.
 `progress` is indexed by task position, so content never reorders a set's tasks; it appends.
 
 ## Trust

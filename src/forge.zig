@@ -196,7 +196,7 @@ pub fn imbue(cfg: *const Cfg, acct: *Account, ctx: Ctx, uid: u32, set: u16, elig
 }
 
 /// A Rune holding id: `type << 8 | level`, levels 1..`rune_fusion.max_level`. Content names the types and their
-/// stats; the package owns the layout so fusion derives its target. Persisted (see docs/save-proposal.md).
+/// stats; the package owns the layout so fusion derives its target. Persisted (see hub spec product/save-proposal.md).
 pub const RuneId = struct {
     type: u16,
     level: u8,

@@ -1,7 +1,7 @@
 # Daily Boss rewards
 
 `f2p.daily_boss` (`src/daily_boss.zig`). Brief §5.8, step 7b of the retention layer
-([meta-layer-proposal.md](meta-layer-proposal.md)).
+(the hub spec `product/meta-layer-proposal.md`).
 
 ## Who owns what
 
@@ -60,4 +60,4 @@ participation).
 ## State
 
 `{ participated, closed, week, week_days, titled }`, one per player, on the server. It is proposed with the other
-modules in [save-proposal.md](save-proposal.md).
+modules in the hub spec `product/save-proposal.md`.

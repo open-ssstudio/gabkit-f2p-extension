@@ -4,7 +4,7 @@
 //! store's `Owned` rule and the per-season pass entitlement are unchanged: a permanent entitlement (Comfort Club) stays
 //! a flag, and `holds` reads both. Extending an active privilege adds to its end; a lapsed one starts again from now.
 //!
-//! The table is caller-owned (a proposed save module, blocked; see docs/save-proposal.md), sized by the caller, and
+//! The table is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md), sized by the caller, and
 //! server-written: each change carries the server's increasing operation id, so a retried change never applies twice.
 //! A stipend, if one ever exists, mails every missed day up to the privilege's end (`owedDays`).
 

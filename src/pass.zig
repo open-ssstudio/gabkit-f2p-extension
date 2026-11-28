@@ -13,7 +13,7 @@
 //! - **Holes:** a reward line with no id (an outfit, a frame) is filled by the period's content, one id per hole in
 //!   order (track, then tier, then line).
 //!
-//! State is caller-owned (a proposed save module, blocked; see docs/save-proposal.md) and written only after the
+//! State is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md) and written only after the
 //! grant succeeds.
 
 const std = @import("std");

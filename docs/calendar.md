@@ -1,6 +1,6 @@
 # Periods, seasons and allowances
 
-`f2p.calendar` (`src/calendar.zig`). Step 6 of the retention layer ([meta-layer-proposal.md](meta-layer-proposal.md)),
+`f2p.calendar` (`src/calendar.zig`). Step 6 of the retention layer (the hub spec `product/meta-layer-proposal.md`),
 agreed by both design sessions on 2026-11-25. Nothing here is a standard key: the calendar and the allowances are
 content.
 

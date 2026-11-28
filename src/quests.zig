@@ -5,7 +5,7 @@
 //! milestone at 3 points ("any three of four"); an activity chest ladder is one set with several milestones.
 //!
 //! The caller records progress from settled receipts or unique attempt records, so a retried settlement never counts
-//! twice. Set state is caller-owned (a proposed save module, blocked; see docs/save-proposal.md) and is written only
+//! twice. Set state is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md) and is written only
 //! after the claim's grant succeeds.
 
 const std = @import("std");

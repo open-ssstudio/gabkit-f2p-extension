@@ -108,7 +108,7 @@ fn devServer(rules: f2p.econ.types.RulesId) f2p.econ.Ctx {
 
 ## 4. What the game persists
 
-Save formats are not package-owned yet: they wait on owner sign-off ([save-proposal.md](save-proposal.md)). Until
+Save formats are not package-owned yet: they wait on owner sign-off (the hub spec `product/save-proposal.md`). Until
 then the game stores these caller-owned states itself, and prototype saves are disposable.
 
 | State | Holds |

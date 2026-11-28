@@ -1,6 +1,6 @@
 //! Account state the grant path writes: the wallet, counted stacks and owned flags, the ledger and the last
 //! applied server receipt number. Tables are sized once at `init` from content counts; no allocation afterwards.
-//! In-memory only until the save module is signed off (docs/save-proposal.md).
+//! In-memory only until the save module is signed off (hub spec product/save-proposal.md).
 
 const std = @import("std");
 const types = @import("types.zig");

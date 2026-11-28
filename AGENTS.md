@@ -15,8 +15,8 @@ still applies.
 | Inn, Quick Nap, ads, expeditions, settlement, farm cap | `docs/idle-and-settlement.md` |
 | Store offers, limits, Growth Funds, Vault, rebate, pushed offers, catalog guardrails | `docs/store.md` |
 | Economy model port, content shape, parity rules, assertions | `docs/model.md` |
-| Proposed save modules (blocked on owner sign-off) | `docs/save-proposal.md` |
-| Retention layer design and order, steps 6–12 (agreed 2026-11-25) | `docs/meta-layer-proposal.md` |
+| Proposed save modules (blocked on owner sign-off) | hub spec `product/save-proposal.md` (`tsh sync` → `.specs/`) |
+| Retention layer design and order, steps 6–12 (agreed 2026-11-25) | hub spec `product/meta-layer-proposal.md` (`tsh sync` → `.specs/`) |
 | Limit periods, season calendar, daily allowances | `docs/calendar.md` |
 | Quests, achievements, activity tracks, task lists | `docs/quests.md` |
 | Daily Boss participation, score tiers, weekly title | `docs/daily-boss.md` |

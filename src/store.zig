@@ -4,7 +4,7 @@
 //!
 //! The server decides: it runs `check` against its own purchase counts and grants every purchase. The client runs
 //! the same calls to display the store. State structs here are caller-owned (server state; see
-//! docs/save-proposal.md) and are written only after the grant succeeds.
+//! hub spec product/save-proposal.md) and are written only after the grant succeeds.
 
 const std = @import("std");
 const schema = @import("standard/schema.zig");

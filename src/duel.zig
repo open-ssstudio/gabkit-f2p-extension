@@ -10,7 +10,7 @@
 //! - **Season end:** the highest league held at any checkpoint, the season end included, pays its `frame`. The top
 //!   ranks of each matchmaking band are a `duel` rank band (`event.payBand`, board = the season id, `State.banded`).
 //!
-//! State is caller-owned (a proposed save module, blocked; see docs/save-proposal.md) and written only after the
+//! State is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md) and written only after the
 //! grant succeeds, so a retried job never pays twice.
 
 const std = @import("std");

@@ -10,7 +10,7 @@
 //! - **End:** `close` converts every unspent token to the leftover currency, rounding up, so nothing is lost silently.
 //!   The caller also settles the event's pass (`pass.settle`) and pays its board (`payBand`).
 //!
-//! State is caller-owned (a proposed save module, blocked; see docs/save-proposal.md) and written only after the
+//! State is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md) and written only after the
 //! grant succeeds.
 
 const std = @import("std");

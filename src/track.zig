@@ -6,7 +6,7 @@
 //! (none at v1). The skill tree is not a currency track: its points come from the level (`skillPoints`) and its
 //! respec is free and refunds nothing.
 //!
-//! State is caller-owned per item (a proposed save module, blocked; see docs/save-proposal.md) and written only after
+//! State is caller-owned per item (a proposed save module, blocked; see hub spec product/save-proposal.md) and written only after
 //! the grant succeeds. Level-ups are client operations the server verifies by replaying the receipts.
 
 const std = @import("std");

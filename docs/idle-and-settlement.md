@@ -8,7 +8,7 @@ design sessions on 2026-11-24.
 ## Shared rules
 
 - **State is the caller's.** `Inn`, `Carry`, `Nap`, `Ads`, `Expeditions`, `Farm` and `Clock` are plain structs; their save
-  module is proposed and blocked ([save-proposal.md](save-proposal.md)). Every paying call grants first and writes
+  module is proposed and blocked (the hub spec `product/save-proposal.md`). Every paying call grants first and writes
   its state only on success.
 - **Clock:** `Clock.observe(wall_s)` keeps time monotonic and reports a backwards jump and the forward span for the
   host to log; timers clamp their own spans. Days start at 00:00 UTC, weeks on Monday 00:00 UTC.

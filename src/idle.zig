@@ -1,7 +1,7 @@
 //! Idle income: the host clock, the shared fractional carry, the Inn with its checkpoints, Quick Nap, the daily ad
 //! cap and expeditions.
 //!
-//! State structs here are owned by the caller (a proposed save module, blocked; see docs/save-proposal.md). Every
+//! State structs here are owned by the caller (a proposed save module, blocked; see hub spec product/save-proposal.md). Every
 //! paying call is atomic: it works out the payout and the next state, grants through `grant`, and writes the state
 //! only once the grant succeeds. Amounts are worked in `_e4` units; the carry turns them into whole units.
 

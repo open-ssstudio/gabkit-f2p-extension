@@ -1,8 +1,8 @@
 //! Shared time: limit periods (store limits, allowances, later quests and passes), the content season calendar and
 //! daily-refill allowances (free entries, scored attempts, free claims).
 //!
-//! Allowance state is caller-owned (a proposed save module, blocked; see docs/save-proposal.md). There is no timed
-//! regen and no Gem refill: both games rule out energy (docs/meta-layer-proposal.md).
+//! Allowance state is caller-owned (a proposed save module, blocked; see hub spec product/save-proposal.md). There is no timed
+//! regen and no Gem refill: both games rule out energy (hub spec product/meta-layer-proposal.md).
 
 const std = @import("std");
 const schema = @import("standard/schema.zig");

@@ -6,7 +6,7 @@ Shared free-to-play meta systems for games built on [GabKit](https://github.com/
 **Status:** steps 1–5 of the first API are built: grant and ledger, the standard economy and its bake, the banner
 service ([docs/banner.md](docs/banner.md)), gear with the Forge ([docs/forge.md](docs/forge.md)), idle income
 with settlement ([docs/idle-and-settlement.md](docs/idle-and-settlement.md)), and the store with its offer catalog
-([docs/store.md](docs/store.md)). The retention layer (steps 6–12, [docs/meta-layer-proposal.md](docs/meta-layer-proposal.md)) is
+([docs/store.md](docs/store.md)). The retention layer (steps 6–12, the hub spec `product/meta-layer-proposal.md`) is
 agreed; step 6, periods, seasons and allowances ([docs/calendar.md](docs/calendar.md)), step 7, quests
 ([docs/quests.md](docs/quests.md)), step 7b, Daily Boss rewards ([docs/daily-boss.md](docs/daily-boss.md)), step 8,
 passes ([docs/pass.md](docs/pass.md)), step 9, events and rank bands ([docs/event.md](docs/event.md), opt-in with
@@ -52,7 +52,7 @@ See [docs/integration.md](docs/integration.md) to build a game on the package, [
 - **Earned is derived:** unlocks are computed from career facts, never stored as flags.
 - A change to the standard, a shared rule or a schema needs both games to agree, and both games' economy-model checks
   to pass.
-- Package-owned save schemas are a persisted format: proposed in [docs/save-proposal.md](docs/save-proposal.md), not
+- Package-owned save schemas are a persisted format: proposed in the hub spec `product/save-proposal.md`, not
   shipped until the owner signs off.
 
 ## Build
