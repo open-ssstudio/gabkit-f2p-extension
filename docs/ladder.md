@@ -6,7 +6,7 @@ bracket grouping, guild membership, contribution and chat. Code: `src/duel.zig`,
 
 ## Duel ladder (`duels`)
 
-v1 holds dsq's Beacon Duels (DESIGN §10, signed):
+v1 holds dsq's Ward Duels (DESIGN §10, signed):
 
 | Key | v1 |
 | --- | --- |
@@ -21,7 +21,7 @@ v1 holds dsq's Beacon Duels (DESIGN §10, signed):
 | --- | ---: | --- | --- |
 | tide | 0 | 1 Scroll + 20 Gems | frame (cosmetic hole) |
 | shoal | 1,100 | 2 Scrolls + 30 Gems | frame |
-| beacon | 1,250 | 3 Scrolls + 40 Gems | frame |
+| ward | 1,250 | 3 Scrolls + 40 Gems | frame |
 | lighthouse | 1,400 | 4 Scrolls + 60 Gems | frame |
 | admiral | 1,550 | 5 Scrolls + 80 Gems | frame |
 

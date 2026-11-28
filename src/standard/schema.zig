@@ -344,7 +344,7 @@ pub const League = struct {
     frame: []const OfferLine = &.{},
 };
 
-/// Async PvP duel ladder rewards and rating (brief §5.10, retention step 10; dsq DESIGN §10 Beacon Duels). Matching,
+/// Async PvP duel ladder rewards and rating (brief §5.10, retention step 10; dsq DESIGN §10 Ward Duels). Matching,
 /// duel cards and replay are the server's. Duels never pay Essence, Hero XP, Materials or gear; under
 /// `pvp.rewards: cosmetic_only` they pay cosmetics only. Off when `enabled` is false: nothing is checked or paid.
 pub const Duels = struct {

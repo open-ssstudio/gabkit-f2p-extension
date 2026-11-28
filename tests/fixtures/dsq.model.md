@@ -103,7 +103,7 @@ Counted apart from the free budget: the weekly league reward plus the first 2 at
 | --- | ---: | --- | ---: |
 | tide | below 1,100 | 1 Scroll + 20 Gems | 2.8 |
 | shoal | 1,100 | 2 Scrolls + 30 Gems | 4.0 |
-| beacon | 1,250 | 3 Scrolls + 40 Gems | 5.2 |
+| ward | 1,250 | 3 Scrolls + 40 Gems | 5.2 |
 | lighthouse | 1,400 | 4 Scrolls + 60 Gems | 6.6 |
 | admiral | 1,550 | 5 Scrolls + 80 Gems | 8.0 |
 

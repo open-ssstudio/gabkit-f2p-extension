@@ -117,7 +117,7 @@ rules, the shop cap and the Event Pass family.
 
 ### Step 10: ladders and guild goals (reward rules)
 
-Built: [ladder.md](ladder.md). v1 holds dsq's signed Beacon Duels values (DESIGN §10); resss02 turns duels off until
+Built: [ladder.md](ladder.md). v1 holds dsq's signed Ward Duels values (DESIGN §10); resss02 turns duels off until
 its Q12 is decided. Brackets and guild goals are opt-in with no v1 values. The agreed text follows.
 
 

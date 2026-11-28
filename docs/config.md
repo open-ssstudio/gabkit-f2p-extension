@@ -105,7 +105,7 @@ Fractional income such as the Inn carry is kept in `_e4` units, and only whole u
   at the top of the list (copying a value isn't signing it). A key the config changes is the game's own number.
 - A config equal to its preset as written gets the preset's rules hash, so moving a game from the override file to a
   config doesn't move its receipts' rules id, provided the config is the resolved economy as written. Any value that
-  differs moves the hash: resss02, moved to a config, keeps `9d9887bb75ca2d12` only by copying its resolved
+  differs moves the hash: resss02, moved to a config, keeps `5a02daa19a13b445` only by copying its resolved
   economy, overrides included.
 
 ## Content manifest

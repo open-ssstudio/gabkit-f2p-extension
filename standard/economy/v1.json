@@ -502,7 +502,7 @@
       "leagues": [
         { "id": "tide", "min_rating": 0, "weekly": [{ "kind": "currency", "id": 3, "amount": 1 }, { "kind": "currency", "id": 4, "amount": 20 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
         { "id": "shoal", "min_rating": 1100, "weekly": [{ "kind": "currency", "id": 3, "amount": 2 }, { "kind": "currency", "id": 4, "amount": 30 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
-        { "id": "beacon", "min_rating": 1250, "weekly": [{ "kind": "currency", "id": 3, "amount": 3 }, { "kind": "currency", "id": 4, "amount": 40 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
+        { "id": "ward", "min_rating": 1250, "weekly": [{ "kind": "currency", "id": 3, "amount": 3 }, { "kind": "currency", "id": 4, "amount": 40 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
         { "id": "lighthouse", "min_rating": 1400, "weekly": [{ "kind": "currency", "id": 3, "amount": 4 }, { "kind": "currency", "id": 4, "amount": 60 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] },
         { "id": "admiral", "min_rating": 1550, "weekly": [{ "kind": "currency", "id": 3, "amount": 5 }, { "kind": "currency", "id": 4, "amount": 80 }], "frame": [{ "kind": "cosmetic", "amount": 1 }] }
       ],

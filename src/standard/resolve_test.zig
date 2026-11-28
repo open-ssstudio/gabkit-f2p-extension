@@ -167,7 +167,7 @@ test "the v1 hash is stable and covers the version" {
     var r = try run("{\"game\":\"g\",\"standard\":1,\"overrides\":{}}", null, &d);
     defer r.deinit();
     // Locks the standard: a change to v1.json or to hashing moves this value. Update it deliberately.
-    try testing.expectEqualStrings("d7a73c16f4dae27c", r.file.rules_hash);
+    try testing.expectEqualStrings("0d6c52d5b365c4c2", r.file.rules_hash);
     const edited = try std.mem.replaceOwned(u8, gpa, r.resolved_json, "\"standard\": 1", "\"standard\": 2");
     defer gpa.free(edited);
     try testing.expectError(error.CorruptData, root.load(gpa, edited));

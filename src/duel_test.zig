@@ -21,7 +21,7 @@ fn standardV1() !resolve.Result {
     return resolve.resolve(gpa, .{ .standard_json = v1, .overrides_json = "{\"game\":\"t\",\"standard\":1,\"overrides\":{}}" }, &d);
 }
 
-test "v1 duels are DESIGN §10's Beacon Duels" {
+test "v1 duels are DESIGN §10's Ward Duels" {
     var res = try standardV1();
     defer res.deinit();
     const d = &res.file.economy.duels;
@@ -87,10 +87,10 @@ test "weekly rollover pays the league; the season frame pays the best checkpoint
     var st: duel.State = .{};
     var r: types.Receipt = .{};
     const w0 = @divFloor(monday, 7 * day); // any key that increases by week
-    try duel.rollover(d, &st, 1, w0, 1260, &a, server, &r); // Beacon: 3 + 40
+    try duel.rollover(d, &st, 1, w0, 1260, &a, server, &r); // Ward: 3 + 40
     try testing.expectError(error.AlreadyPaid, duel.rollover(d, &st, 1, w0, 1260, &a, server, &r));
     try duel.rollover(d, &st, 1, w0 + 1, 1420, &a, server, &r); // Lighthouse: 4 + 60
-    try duel.rollover(d, &st, 1, w0 + 2, 1300, &a, server, &r); // Beacon again
+    try duel.rollover(d, &st, 1, w0 + 2, 1300, &a, server, &r); // Ward again
     try testing.expectEqual(@as(i64, 10), a.currency(.scrolls));
     try testing.expectEqual(@as(i64, 140), a.currency(.gems));
     try testing.expectEqual(types.SourceTag.duel_week, r.source.tag);

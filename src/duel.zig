@@ -1,7 +1,7 @@
 //! Duel ladder (brief §5.10, retention step 10): rating math and the pay-once duel rewards.
 //!
 //! The server owns matching, duel cards, replay and the once-a-day pair rule; only server-verified results reach this
-//! file. Rewards are standard values (`economy.duels`, dsq DESIGN §10 Beacon Duels):
+//! file. Rewards are standard values (`economy.duels`, dsq DESIGN §10 Ward Duels):
 //!
 //! - **Daily wins:** the first `daily_wins.count` attack wins of a UTC day each pay `daily_wins.reward`. Defenses run
 //!   unattended and never pay.
