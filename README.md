@@ -1,6 +1,6 @@
 # gabkit-f2p-extension
 
-Shared free-to-play meta systems for games built on [GabKit](https://github.com/gabins123): **resss02** and
+Shared free-to-play meta systems for games built on [GabKit](https://github.com/open-ssstudio/gabkit): **resss02** and
 **resss03 (dsq-f2p)**. It is game-side code that sits next to GabKit, not inside it.
 
 **Status:** steps 1–5 of the first API are built: grant and ledger, the standard economy and its bake, the banner
